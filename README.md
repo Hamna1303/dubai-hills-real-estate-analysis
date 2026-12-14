@@ -2,6 +2,8 @@
 
 Exploratory analysis of off-plan property projects in Dubai Hills Estate, Dubai, using Python. The project looks at which projects are most expensive, which sell the most, and whether price is related to sales.
 
+🔗 **Live app:** [Dubai Hills Estate Price Estimator](https://dubai-hills-price-estimator.streamlit.app)
+
 ## Dataset
 - **Source:** [Dubai Hills Estate Off-Plan Projects 2026 (Kaggle)](PASTE-YOUR-KAGGLE-LINK-HERE)
 - **Size:** 30 projects, with sales counts, median, minimum and maximum prices, price per sq ft, bedroom types and latest sale month
@@ -39,9 +41,18 @@ Price ranges for the 10 best-selling projects, from the cheapest to the most exp
 ## Limitations
 The data covers only 30 off-plan projects in one community, so these are patterns I observed and not proof for the whole Dubai market.
 
-## Next steps
-- Build a price prediction model using scikit-learn
-- Create an interactive Streamlit app where users pick an area and size to see an estimated price
+## Price prediction model and app
+
+I built a simple linear regression model (scikit-learn) that estimates a project's median sale price from three inputs: median price per sq ft, minimum bedrooms and maximum bedrooms. I deployed it as an interactive app using Streamlit.
+
+**Result on a small test set (6 projects):**
+- R2 score: 0.78
+- Average error: about AED 655,000
+- It predicts mid-priced projects well, but underestimates the most expensive one (actual AED 7.67M, predicted about AED 5.4M), because the training data has very few high-priced examples.
+
+![Actual vs predicted prices](images/actual_vs_predicted.png)
+
+**Files:** `app.py` (the Streamlit app), `model.json` (the trained model's coefficients), `requirements.txt`
 
 ## Author
 Fathimathul Hamna Shamsheer
