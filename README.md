@@ -1,8 +1,8 @@
 # Dubai Hills Estate Off-Plan Property Analysis
 
-Exploratory analysis of off-plan property projects in Dubai Hills Estate, Dubai, using Python. The project looks at which projects are most expensive, which sell the most, and whether price is related to sales.
-
 🔗 **Live app:** [Dubai Hills Estate Price Estimator](https://dubai-hills-price-estimator.streamlit.app)
+
+Exploratory analysis of off-plan property projects in Dubai Hills Estate, Dubai, using Python. The project looks at which projects are most expensive, which sell the most, and whether price is related to sales.
 
 ## Dataset
 - **Source:** [Dubai Hills Estate Off-Plan Projects 2026 (Kaggle)](PASTE-YOUR-KAGGLE-LINK-HERE)
