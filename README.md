@@ -16,8 +16,10 @@ Python, pandas, matplotlib, seaborn, SQL (DuckDB), scikit-learn, Streamlit, Jupy
 
 ## What I did
 1. Loaded and inspected the data
-2. Cleaned it: converted price columns to numbers, converted sale months to dates, and extracted minimum and maximum bedroom counts from text such as "1, 2 and 3 BR"
+2. Cleaned it: checked that price columns are numeric, converted sale months to dates, and extracted minimum and maximum bedroom counts from text such as "1, 2 and 3 BR"
 3. Explored the data and built 4 visualisations
+4. Queried the data with SQL (DuckDB)
+5. Built a prediction model and app
 
 ## Key findings
 
@@ -51,7 +53,7 @@ I built a simple linear regression model (scikit-learn) that estimates a project
 **Result on a small test set (6 projects):**
 - R2 score: 0.78
 - Average error: about AED 655,000
-- It predicts mid-priced projects well, but underestimates the most expensive one (actual AED 7.67M, predicted about AED 5.5M), because the training data has very few high-priced examples.
+- It is close on some mid-priced projects but off by up to about AED 700,000 on others, but underestimates the most expensive one (actual AED 7.67M, predicted about AED 5.5M), because the training data has very few high-priced examples.
 
 ![Actual vs predicted prices](images/actual_vs_predicted.png)
 
