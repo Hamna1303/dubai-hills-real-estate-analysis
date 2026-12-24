@@ -9,6 +9,8 @@ Exploratory analysis of off-plan property projects in Dubai Hills Estate, Dubai,
 
 - **Size:** 30 projects, with sales counts, median, minimum and maximum prices, price per sq ft, bedroom types and latest sale month
 
+- **Original data:** Invest Dubai Off-Plan (CC BY 4.0)
+
 ## Tools
 Python, pandas, matplotlib, seaborn, Jupyter/Kaggle Notebook
 
