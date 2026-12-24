@@ -5,7 +5,8 @@
 Exploratory analysis of off-plan property projects in Dubai Hills Estate, Dubai, using Python. The project looks at which projects are most expensive, which sell the most, and whether price is related to sales.
 
 ## Dataset
-- **Source:** [Dubai Hills Estate Off-Plan Projects 2026 (Kaggle)](PASTE-YOUR-KAGGLE-LINK-HERE)
+- **Source:** https://www.kaggle.com/datasets/hamnashamsheer/dubai-hills-estate-offplan-projects-2026
+
 - **Size:** 30 projects, with sales counts, median, minimum and maximum prices, price per sq ft, bedroom types and latest sale month
 
 ## Tools
