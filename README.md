@@ -12,7 +12,7 @@ Exploratory analysis of off-plan property projects in Dubai Hills Estate, Dubai,
 - **Original data:** Invest Dubai Off-Plan (CC BY 4.0)
 
 ## Tools
-Python, pandas, matplotlib, seaborn, Jupyter/Kaggle Notebook
+Python, pandas, matplotlib, seaborn, SQL (DuckDB), scikit-learn, Streamlit, Jupyter/Kaggle Notebook
 
 ## What I did
 1. Loaded and inspected the data
