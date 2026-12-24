@@ -53,7 +53,7 @@ I built a simple linear regression model (scikit-learn) that estimates a project
 **Result on a small test set (6 projects):**
 - R2 score: 0.78
 - Average error: about AED 655,000
-- It is close on some mid-priced projects but off by up to about AED 700,000 on others, but underestimates the most expensive one (actual AED 7.67M, predicted about AED 5.5M), because the training data has very few high-priced examples.
+- It is close on some mid-priced projects but off by up to about AED 700,000 on others. It underestimates the most expensive one (actual AED 7.67M, predicted about AED 5.5M), because the training data has very few high-priced examples.
 
 ![Actual vs predicted prices](images/actual_vs_predicted.png)
 
